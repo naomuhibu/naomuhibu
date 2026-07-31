@@ -18,9 +18,3 @@ I am a creator and engineer passionate about bridging the gap between logic and 
 * **Cutting-edge Tech:** Deeply interested in **IoT sensor integration, Computer Vision, and XR (AR/VR)** for sustainable agriculture.
 * **Creative Engineering:** Combining my passion for music, design, and systematic problem-solving to build Digital Twins.
 
----
-
-### 🌐 Connect with Me
-
-* **Home Page:** [https://naomuhibu.github.io](https://naomuhibu.github.io)
-* **Portfolio:** [https://glittery-yeot-2007a5.netlify.app](https://glittery-yeot-2007a5.netlify.app)
