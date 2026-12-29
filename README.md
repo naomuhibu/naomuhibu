@@ -26,9 +26,3 @@ A Unity game. I worked on the visual effects, sound effects, and spatial audio. 
 
 **[Whac-A-Cupcakes](https://github.com/naomuhibu/WhacACupcakes/wiki)**
 A short, playful game project.
-
-## What I'm exploring
-
-- **Sensing:** IoT sensors and computer vision for sustainable agriculture
-- **Digital twins:** virtual models of real land and growing systems
-- **XR:** AR and VR as ways to see and work with environmental data
